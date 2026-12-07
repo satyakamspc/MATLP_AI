@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environment files & secrets (never commit real secrets)
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.secrets
+
+# Local databases & storage artifacts
+*.db
+*.sqlite
+*.sqlite3
+data/*
+!data/.gitkeep
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# macOS
+.DS_Store

@@ -1,0 +1,12 @@
+{
+  "translated_content": "• निजी [NRP] रेसिपी को सुरक्षित रूप से स्टोर और रिट्रीव करें",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 320,
+    "generated_token_count": 60,
+    "total_tokens": 380,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "translated_content": "चरण-3 अब स्थान का चयन [LOCATION] के रूप में करें, योजना को मुफ्त (लाइट प्लान) के रूप में चुनें और [ORGANIZATION] के साथ सहमत हों, फिर [ORGANIZATION] पर क्लिक करें।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 348,
+    "generated_token_count": 139,
+    "total_tokens": 487,
+    "finish_reason": "stop"
+  }
+}

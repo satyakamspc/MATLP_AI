@@ -1,0 +1,12 @@
+{
+  "translated_content": "(प्रो टिप: अगर आप कई CLI टूल और IDE के बीच बाउंस करते हैं, तो सामुदायिक प्रबंधक जैसे",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 524,
+    "generated_token_count": 374,
+    "total_tokens": 898,
+    "finish_reason": "stop"
+  }
+}

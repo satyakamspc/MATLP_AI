@@ -1,0 +1,12 @@
+{
+  "translated_content": "आपके लिए इसे लिख देगा। दूसरे शब्दों में, यदि कोई कार्य जटिल नहीं है, दोहराव वाला है, और इसे बार-बार किया जाता है, तो यह एक कौशल बन जाता है।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 546,
+    "generated_token_count": 626,
+    "total_tokens": 1172,
+    "finish_reason": "stop"
+  }
+}

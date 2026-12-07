@@ -1,0 +1,12 @@
+{
+  "translated_content": "एक [LOCATION]-संचालित प्रणाली का डिज़ाइन और विकास करें जो निम्नलिखित कार्य कर सके:",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 303,
+    "generated_token_count": 78,
+    "total_tokens": 381,
+    "finish_reason": "stop"
+  }
+}

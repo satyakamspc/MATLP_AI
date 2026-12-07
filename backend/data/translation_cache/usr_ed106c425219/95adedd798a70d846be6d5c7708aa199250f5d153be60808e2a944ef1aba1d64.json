@@ -1,0 +1,12 @@
+{
+  "translated_content": "➢   मुझे [PERSON_5] की रेसिपी [PERSON_6] और आलू के साथ दीजिए\n➢   मुझे [ORGANIZATION] पुडिंग की रेसिपी यंग कोकोनट फ्लेश के साथ दीजिए",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 569,
+    "generated_token_count": 401,
+    "total_tokens": 970,
+    "finish_reason": "stop"
+  }
+}

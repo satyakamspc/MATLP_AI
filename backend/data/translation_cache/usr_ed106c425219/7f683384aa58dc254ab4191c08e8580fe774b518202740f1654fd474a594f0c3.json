@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\nएक कौशल ट्रिगर होने के बाद, अंतिम आउटपुट (एजेंट द्वारा कही गई बात) और उपकरण प्रक्षेपवक्र (एजेंट द्वारा किया गया कार्य) दोनों का परीक्षण अलग-अलग करें।\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 583,
+    "generated_token_count": 776,
+    "total_tokens": 1359,
+    "finish_reason": "stop"
+  }
+}

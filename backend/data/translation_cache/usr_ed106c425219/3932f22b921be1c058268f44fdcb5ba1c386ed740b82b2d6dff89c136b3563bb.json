@@ -1,0 +1,12 @@
+{
+  "translated_content": "वर्तमान में, व्यंजनों का प्रबंधन शेफ और रसोई कर्मचारियों द्वारा मैनुअली किया जाता है, जिससे यह कठिन हो जाता है:",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 376,
+    "generated_token_count": 118,
+    "total_tokens": 494,
+    "finish_reason": "stop"
+  }
+}

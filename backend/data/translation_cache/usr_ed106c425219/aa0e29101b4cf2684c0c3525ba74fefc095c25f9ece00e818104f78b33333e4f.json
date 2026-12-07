@@ -1,0 +1,12 @@
+{
+  "translated_content": "कौशल लिखने और उपयोग करना शुरू करने के लिए। उनके पास सामग्री पहले से ही है; बस अनुवाद करने का काम बचा है",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 503,
+    "generated_token_count": 300,
+    "total_tokens": 803,
+    "finish_reason": "stop"
+  }
+}

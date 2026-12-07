@@ -1,0 +1,12 @@
+{
+  "translated_content": "•\t संदर्भ। ज्ञान जो केवल तभी प्रासंगिक होता है जब कौशल चल रहा होता है (डोमेन सिद्धांत,",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 759,
+    "generated_token_count": 935,
+    "total_tokens": 1694,
+    "finish_reason": "stop"
+  }
+}

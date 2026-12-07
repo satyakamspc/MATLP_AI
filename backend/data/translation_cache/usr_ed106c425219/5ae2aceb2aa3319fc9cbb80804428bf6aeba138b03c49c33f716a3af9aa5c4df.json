@@ -1,0 +1,12 @@
+{
+  "translated_content": "यह मेटा-कौशल क्षेत्र है: ऐसे कौशल जिनका काम अन्य कौशल को कैप्चर या सुधारना होता है। उपकरण",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 589,
+    "generated_token_count": 493,
+    "total_tokens": 1082,
+    "finish_reason": "stop"
+  }
+}

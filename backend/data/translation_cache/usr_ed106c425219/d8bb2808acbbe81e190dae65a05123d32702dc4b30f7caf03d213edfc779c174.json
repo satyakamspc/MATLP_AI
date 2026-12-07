@@ -1,0 +1,12 @@
+{
+  "translated_content": "➢   मुझे [LOCATION] [PERSON_4] की रेसिपी चिली पेस्ट के साथ दीजिए",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 569,
+    "generated_token_count": 401,
+    "total_tokens": 970,
+    "finish_reason": "stop"
+  }
+}

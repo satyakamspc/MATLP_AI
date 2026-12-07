@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\nसंदर्भ रोट। कौशल इसे तब ही लोड करके हल करते हैं जब उनकी आवश्यकता हो। अनुभाग\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 560,
+    "generated_token_count": 675,
+    "total_tokens": 1235,
+    "finish_reason": "stop"
+  }
+}

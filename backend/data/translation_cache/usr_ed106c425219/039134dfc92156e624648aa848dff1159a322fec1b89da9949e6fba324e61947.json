@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\nइसे करने का एक स्मार्ट तरीका मूल्यांकन-संचालित विकास (EDD) का उपयोग करना है। तीन JSON मूल्यांकन मामले (इनपुट, अपेक्षित उपकरण, अपेक्षित आउटपुट) लिखकर कार्यप्रवाह को उलटें।\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 583,
+    "generated_token_count": 776,
+    "total_tokens": 1359,
+    "finish_reason": "stop"
+  }
+}

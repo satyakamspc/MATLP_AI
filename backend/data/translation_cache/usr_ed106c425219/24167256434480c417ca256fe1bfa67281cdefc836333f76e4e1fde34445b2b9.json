@@ -1,0 +1,12 @@
+{
+  "translated_content": "एक राउटर द्वारा सब-एजेंट्स को डिस्पैच करने के बजाय, आपके पास एक एजेंट है जिसमें स्किल्स की एक लाइब्रेरी है। स्किल्स कमांड चला सकते हैं, एमसीपी सर्वर कॉल कर सकते हैं, और पायथन स्क्रिप्ट बंडल कर सकते हैं। एजेंट तय करता है कि कौन सा लोड करना है",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 579,
+    "generated_token_count": 648,
+    "total_tokens": 1227,
+    "finish_reason": "stop"
+  }
+}

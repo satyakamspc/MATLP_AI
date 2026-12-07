@@ -1,0 +1,12 @@
+{
+  "translated_content": "•\nसंवादात्मक [LOCATION] का उपयोग करके रेस्टोरेंट कर्मचारियों को प्रशिक्षित करने में सहायता करें",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 312,
+    "generated_token_count": 94,
+    "total_tokens": 406,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "translated_content": "(धैर्य नहीं? अनुबंध A एक प्रिंटेबल संचालन चीट शीट प्रदान करता है, और अनुबंध B चलता है",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 505,
+    "generated_token_count": 258,
+    "total_tokens": 763,
+    "finish_reason": "stop"
+  }
+}

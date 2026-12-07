@@ -1,0 +1,12 @@
+{
+  "translated_content": "3.\t बहु-एजेंट अतिभार. पारिस्थितिकी तंत्र जटिल बहु-एजेंट प्रणालियों से भरा हुआ था",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 575,
+    "generated_token_count": 640,
+    "total_tokens": 1215,
+    "finish_reason": "stop"
+  }
+}

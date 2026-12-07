@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\nबनाम कौशल को अलग से। जब एक बहु-कौशल प्रक्षेपवक्र विफल होता है, तो अक्सर एजेंट मार्गदर्शन, निर्देश गुणवत्ता या निष्पादन विश्वसनीयता को अलग करना असंभव होता है। सरलीकृत कैलिब्रेशन के लिए,\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 561,
+    "generated_token_count": 591,
+    "total_tokens": 1152,
+    "finish_reason": "stop"
+  }
+}

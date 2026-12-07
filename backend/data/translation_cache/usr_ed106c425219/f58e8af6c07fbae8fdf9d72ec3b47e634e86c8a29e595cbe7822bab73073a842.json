@@ -1,0 +1,12 @@
+{
+  "translated_content": "एक वेक्टर डीबी, एक एम्बेडिंग मॉडल, और एक चंकिंग रणनीति जिसकी गुणवत्ता का कोई संबंध वास्तविक प्रक्रियाओं से नहीं है।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 602,
+    "generated_token_count": 563,
+    "total_tokens": 1165,
+    "finish_reason": "stop"
+  }
+}

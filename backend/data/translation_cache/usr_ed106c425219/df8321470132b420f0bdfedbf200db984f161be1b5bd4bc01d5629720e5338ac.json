@@ -1,0 +1,12 @@
+{
+  "translated_content": "दो चीजें हैं जिन्हें शुरू से ही सही करना महत्वपूर्ण है: नामकरण और विवरण क्षेत्र।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 638,
+    "generated_token_count": 856,
+    "total_tokens": 1494,
+    "finish_reason": "stop"
+  }
+}

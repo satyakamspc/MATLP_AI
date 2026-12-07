@@ -1,0 +1,12 @@
+{
+  "translated_content": "चरण-8 अब आप अपने एजेंट को कॉन्फ़िगर कर सकते हैं।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 432,
+    "generated_token_count": 159,
+    "total_tokens": 591,
+    "finish_reason": "stop"
+  }
+}

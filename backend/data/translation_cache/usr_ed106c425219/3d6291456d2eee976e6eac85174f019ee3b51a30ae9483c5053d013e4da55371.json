@@ -1,0 +1,12 @@
+{
+  "translated_content": "ट्रेस को देखें ताकि पुष्टि हो सके कि स्किल वास्तव में ट्रिगर हुआ। फिर एक प्रॉम्प्ट आज़माएँ जहाँ इसे ट्रिगर नहीं होना चाहिए",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 607,
+    "generated_token_count": 571,
+    "total_tokens": 1178,
+    "finish_reason": "stop"
+  }
+}

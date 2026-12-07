@@ -1,0 +1,12 @@
+{
+  "translated_content": "चैटबॉट्स, कोडिंग एजेंट्स या मल्टी-एजेंट उद्यम उपयोग मामलों के लिए कौशल?\n13",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 712,
+    "generated_token_count": 693,
+    "total_tokens": 1405,
+    "finish_reason": "stop"
+  }
+}

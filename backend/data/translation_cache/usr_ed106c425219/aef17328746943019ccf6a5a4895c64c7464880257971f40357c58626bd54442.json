@@ -1,0 +1,36 @@
+{
+  "translated_content": "| कानून | मूल सिद्धांत | समीकरण | मुख्य अवधारणा |\n| --- | --- | --- | --- |\n| पहला नियम | शुद्ध बल के बिना गति अपरिवर्तित रहती है। | ∑F = 0  | जड़त्व और संतुलन |\n| दूसरा नियम | शुद्ध बल आनुपातिक त्वरण उत्पन्न करता है। | F = m × a | बल, द्रव्यमान और संवेग |\n| तीसरा नियम | बल हमेशा बराबर, विपरीत जोड़े में होते हैं। | F = −F 12 21 | क्रिया-प्रतिक्रिया युग्म |",
+  "model_id": "sarvam-translate:v1",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "provider": "sarvam",
+    "chunk_count": 16,
+    "latency_ms": 11658,
+    "request_ids": [
+      "20261207_63e1a83f-60e5-4f83-a7e5-1b1b0b4c3f0a",
+      "20261207_37ae9128-ebd7-42f1-81e1-1067e8ecca07",
+      "20261207_2459fd75-47be-4ad8-9d8e-fdc76792fb09",
+      "20261207_0bf84b78-1486-4f42-b6b5-cee7f2b38d67",
+      "20261207_9ec21af0-de05-4b07-a4b7-8a094a87df65",
+      "20261207_a8cf54ff-ee8b-4cd0-94f7-a829565647bb",
+      "20261207_790ca4b3-9859-43e2-9192-f2fae15d77fa",
+      "20261207_089a329e-205a-4f51-8554-bbb871fcaeb0",
+      "20261207_a6ef850f-78b6-45f3-a4fb-1d448d14dcd6",
+      "20261207_43e92961-b185-461a-bae8-281f8cb5b5de",
+      "20261207_14baaaad-d963-46cc-b5f5-a63534efc046",
+      "20261207_3e50607d-6fd3-4e3c-8df9-8bc0851b66c9",
+      "20261207_ee2e10d5-0d6a-44c3-a0d8-e1742cc8cc2c",
+      "20261207_870c954e-92bd-4ea2-9e63-1c3cd0662b74",
+      "20261207_041ce55d-c07c-4382-84e8-79ac6dacb9b5",
+      "20261207_4d873d4f-b6ab-435e-bfd7-5ae1e013c557"
+    ],
+    "table_preserved": true,
+    "fallback_triggered": true,
+    "primary_provider_attempted": "granite"
+  },
+  "provider": "sarvam",
+  "fallback_triggered": true,
+  "fallback_reason": "IBM quota exhausted. Automatically switched to Sarvam AI.",
+  "primary_provider_attempted": "granite"
+}

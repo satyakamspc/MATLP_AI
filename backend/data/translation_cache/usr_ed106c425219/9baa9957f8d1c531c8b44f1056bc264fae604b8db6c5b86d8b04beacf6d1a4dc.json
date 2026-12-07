@@ -1,0 +1,12 @@
+{
+  "translated_content": "मांग पर लोड होते हैं। सबसे साफ सेटअप दोनों का उपयोग करते हैं। AGENTS.md को कसकर रखें (प्रोजेक्ट सम्मेलन,",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 599,
+    "generated_token_count": 587,
+    "total_tokens": 1186,
+    "finish_reason": "stop"
+  }
+}

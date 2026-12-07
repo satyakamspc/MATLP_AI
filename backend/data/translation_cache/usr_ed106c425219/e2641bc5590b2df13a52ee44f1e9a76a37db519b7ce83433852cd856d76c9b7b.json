@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\nस्निपेट 1: निर्देशिका वृक्ष संरचना जो कैफे-तैयारी कौशल के लिए मानक लेआउट और प्रगतिशील प्रकटीकरण डिज़ाइन दिखाती है\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 742,
+    "generated_token_count": 890,
+    "total_tokens": 1632,
+    "finish_reason": "stop"
+  }
+}

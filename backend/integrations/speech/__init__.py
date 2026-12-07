@@ -1,0 +1,1 @@
+"""Local-first speech provider integrations (STT and TTS)."""

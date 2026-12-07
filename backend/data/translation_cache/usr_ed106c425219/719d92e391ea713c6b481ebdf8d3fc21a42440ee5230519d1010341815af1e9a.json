@@ -1,0 +1,20 @@
+{
+  "translated_content": "त्वरित संदर्भ सारांश",
+  "model_id": "sarvam-translate:v1",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "provider": "sarvam",
+    "chunk_count": 1,
+    "latency_ms": 650,
+    "request_ids": [
+      "20261207_dcc6b936-6bc1-4583-92dc-2200d14d5051"
+    ],
+    "fallback_triggered": true,
+    "primary_provider_attempted": "granite"
+  },
+  "provider": "sarvam",
+  "fallback_triggered": true,
+  "fallback_reason": "IBM quota exhausted. Automatically switched to Sarvam AI.",
+  "primary_provider_attempted": "granite"
+}

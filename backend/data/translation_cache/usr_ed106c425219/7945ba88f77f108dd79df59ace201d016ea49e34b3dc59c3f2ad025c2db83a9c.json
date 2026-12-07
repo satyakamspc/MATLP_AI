@@ -1,0 +1,12 @@
+{
+  "translated_content": "इस व्हाइटपेपर में हम दो पर्सोना को समायोजित करते हैं: बिल्डर (जो स्किल्स का उपयोग करते हैं) और डेवलपर्स (जो उन्हें बनाते हैं, वर्जन करते हैं और प्रबंधित करते हैं)। हम धीरे-धीरे यह समझाएंगे कि स्किल क्या है और",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 532,
+    "generated_token_count": 462,
+    "total_tokens": 994,
+    "finish_reason": "stop"
+  }
+}

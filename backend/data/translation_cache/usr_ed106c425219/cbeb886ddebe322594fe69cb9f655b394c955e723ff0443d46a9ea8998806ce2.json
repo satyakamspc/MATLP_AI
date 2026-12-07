@@ -1,0 +1,12 @@
+{
+  "translated_content": "---\nname: cafe-preparation\ndescription: |\nदैनिक सामग्री आवश्यकताओं की गणना करता है और कैफे संचालन के लिए तैयारी पत्र उत्पन्न करता है।\nजब उपयोगकर्ता दैनिक मात्राओं का अनुमान लगाने, पेय को सामग्रियों में परिवर्तित करने, या खरीदारी सूचियाँ उत्पन्न करने के लिए कहता है तो इसका उपयोग करें।\nइसका उपयोग कर्मचारी शिफ्ट शेड्यूलिंग या वित्तीय लेखांकन के लिए न करें।\n---",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 638,
+    "generated_token_count": 856,
+    "total_tokens": 1494,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "translated_content": "कौशल एक फ़ोल्डर है जिसमें SKILL.md फ़ाइल, स्क्रिप्ट/, संदर्भ/ और संपत्ति/ निर्देशिकाएँ होती हैं। अनुभाग 2 विस्तार से अंगभंग को कवर करता है।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 566,
+    "generated_token_count": 539,
+    "total_tokens": 1105,
+    "finish_reason": "stop"
+  }
+}

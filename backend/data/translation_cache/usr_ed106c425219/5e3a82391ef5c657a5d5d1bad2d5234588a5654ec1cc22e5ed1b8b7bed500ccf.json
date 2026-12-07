@@ -1,0 +1,12 @@
+{
+  "translated_content": "निर्देशिका में रहता है और इसमें SKILL.md होना चाहिए। कैनोनिकल संरचना को देखने के लिए, जो",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 569,
+    "generated_token_count": 500,
+    "total_tokens": 1069,
+    "finish_reason": "stop"
+  }
+}

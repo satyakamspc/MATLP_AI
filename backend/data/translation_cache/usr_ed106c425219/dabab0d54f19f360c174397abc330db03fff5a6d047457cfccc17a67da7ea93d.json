@@ -1,0 +1,12 @@
+{
+  "translated_content": "सलाह: अपने विशिष्ट कोडिंग एजेंट या एआई चैटबॉट के दस्तावेज़ीकरण की जाँच करें",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 535,
+    "generated_token_count": 330,
+    "total_tokens": 865,
+    "finish_reason": "stop"
+  }
+}

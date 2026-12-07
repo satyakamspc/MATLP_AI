@@ -1,0 +1,12 @@
+{
+  "translated_content": "नियम: यदि SKILL.md लंबा होने लगता है, तो अगला अनुच्छेद संभवतः बॉडी में नहीं, बल्कि",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 759,
+    "generated_token_count": 935,
+    "total_tokens": 1694,
+    "finish_reason": "stop"
+  }
+}

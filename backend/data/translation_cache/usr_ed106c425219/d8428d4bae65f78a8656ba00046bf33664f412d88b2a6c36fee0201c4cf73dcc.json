@@ -1,0 +1,12 @@
+{
+  "translated_content": "एक प्रारूप में जिसे एजेंट स्मार्टली उपयोग कर सके।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 503,
+    "generated_token_count": 300,
+    "total_tokens": 803,
+    "finish_reason": "stop"
+  }
+}

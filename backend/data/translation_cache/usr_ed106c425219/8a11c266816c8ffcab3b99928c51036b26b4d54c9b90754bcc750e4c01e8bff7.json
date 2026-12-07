@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\nहमेशा लोड होने वाले मेटाडाटा के टोकन: लॉजिस्टिक्स अनुरोध मजबूत सक्रियण संकेत ले जाते हैं:\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 615,
+    "generated_token_count": 603,
+    "total_tokens": 1218,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "translated_content": "बहुत स्पष्ट रूप से कहने के लिए: एजेंट कौशल मल्टी-एजेंट आर्किटेक्चर को नहीं मारते हैं।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 576,
+    "generated_token_count": 539,
+    "total_tokens": 1115,
+    "finish_reason": "stop"
+  }
+}

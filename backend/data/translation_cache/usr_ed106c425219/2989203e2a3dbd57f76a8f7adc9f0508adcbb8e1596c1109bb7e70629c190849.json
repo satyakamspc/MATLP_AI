@@ -1,0 +1,12 @@
+{
+  "translated_content": "चरण-१९ अपनी आवश्यकता के अनुसार नीचे दिया गया प्रॉम्प्ट दें\n[LOCATION] [PERSON_6] के साथ चिली पेस्ट की रेसिपी दीजिए",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 333,
+    "generated_token_count": 113,
+    "total_tokens": 446,
+    "finish_reason": "stop"
+  }
+}

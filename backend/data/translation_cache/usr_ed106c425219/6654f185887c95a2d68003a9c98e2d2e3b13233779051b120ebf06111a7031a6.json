@@ -1,0 +1,12 @@
+{
+  "translated_content": "[संगठन] अब नीचे स्क्रॉल करें और एजेंट शैली को RaAct में बदलें।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 392,
+    "generated_token_count": 72,
+    "total_tokens": 464,
+    "finish_reason": "stop"
+  }
+}

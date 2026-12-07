@@ -1,0 +1,12 @@
+{
+  "translated_content": "कौशल को लगातार सक्रिय करना। अधिक महत्वपूर्ण रूप से, निर्देशों से वंचित कौशल ने 58% स्कोर किया, जबकि",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 583,
+    "generated_token_count": 660,
+    "total_tokens": 1243,
+    "finish_reason": "stop"
+  }
+}

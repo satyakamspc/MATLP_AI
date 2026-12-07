@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\n•\\nसामग्री, व्यंजन प्रकार, मसाले का स्तर, या ग्राहक प्राथमिकताओं के आधार पर रेसिपी सिफारिशें उत्पन्न करें\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 693,
+    "generated_token_count": 965,
+    "total_tokens": 1658,
+    "finish_reason": "stop"
+  }
+}

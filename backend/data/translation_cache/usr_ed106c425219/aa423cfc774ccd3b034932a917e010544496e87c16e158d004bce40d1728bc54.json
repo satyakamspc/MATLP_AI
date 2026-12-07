@@ -1,0 +1,12 @@
+{
+  "translated_content": "प्लेटफ़ॉर्म या उपभोक्ता एआई चैटबॉट्स का उपयोग कर रहे हैं, तो आप कम ही टर्मिनल या छिपे हुए फ़ोल्डर को छूते हैं। ये",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 475,
+    "generated_token_count": 279,
+    "total_tokens": 754,
+    "finish_reason": "stop"
+  }
+}

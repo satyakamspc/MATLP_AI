@@ -1,0 +1,12 @@
+{
+  "translated_content": "इसी अध्ययन में, वर्सेल ने यह भी उल्लेख किया कि प्रोजेक्ट कन्वेंशन के लिए एक निष्क्रिय AGENTS.md सूची",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 583,
+    "generated_token_count": 660,
+    "total_tokens": 1243,
+    "finish_reason": "stop"
+  }
+}

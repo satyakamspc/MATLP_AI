@@ -1,0 +1,12 @@
+{
+  "translated_content": "नीचे दैनिक कैफे तैयारी करने के लिए डिज़ाइन किए गए कौशल के लिए एक चित्रात्मक फ़ोल्डर है।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 569,
+    "generated_token_count": 500,
+    "total_tokens": 1069,
+    "finish_reason": "stop"
+  }
+}

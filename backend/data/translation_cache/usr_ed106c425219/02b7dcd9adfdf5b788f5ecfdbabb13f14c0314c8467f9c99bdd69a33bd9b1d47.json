@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\nएजेंट स्किल्स क्रॉस-प्लेटफ़ॉर्म पोर्टेबिलिटी के लिए मानक बन रहे हैं। लेकिन क्यों\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 560,
+    "generated_token_count": 675,
+    "total_tokens": 1235,
+    "finish_reason": "stop"
+  }
+}

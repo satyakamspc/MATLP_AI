@@ -1,0 +1,12 @@
+{
+  "translated_content": "एक कौशल जो कभी नहीं फायर होता है, मदद नहीं कर सकता। एक कौशल जो बहुत व्यापक रूप से फायर होता है, अप्रासंगिक संदर्भ इंजेक्ट करता है।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 564,
+    "generated_token_count": 561,
+    "total_tokens": 1125,
+    "finish_reason": "stop"
+  }
+}

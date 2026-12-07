@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\ncafe-preparation/\\n├── SKILL.md\\n# आवश्यक: मेटाडाटा + निर्देश\\n├── scripts/\\n# वैकल्पिक: कोई भी भाषा में कार्यकारी कोड\\n│   ├── calc_quantities.py\\n# लैट्स, क्रोइसैंट आदि का अनुमान लगाएँ\\n│   └── convert_to_ingredients.py\\n# पेय और पेस्ट्री को..\\n├── references/\\n# वैकल्पिक: पूरक संदर्भ\\n│   ├── menu_and_recipes.md\\n# मैचा लैट्टे: 3g पाउडर, 200ml...\\n│   └── minimums.md\\n# हमेशा कम से कम 40 लैट्स के लिए तैयार रहें...\\n└── assets/\\n# वैकल्पिक: टेम्प्लेट, कॉन्फ़िग्स, स्कीमा\\n├── prep_sheet_template.md\\n# किचन स्टाफ के लिए अंतिम लेआउट\\n└── shopping_list_template.md\\n# वेंडर ऑर्डरिंग के लिए लेआउट\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 742,
+    "generated_token_count": 890,
+    "total_tokens": 1632,
+    "finish_reason": "stop"
+  }
+}

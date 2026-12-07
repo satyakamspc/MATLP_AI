@@ -1,0 +1,20 @@
+{
+  "translated_content": "सर आइजैक न्यूटन द्वारा फिलोसोफीए नैचुरेलिस प्रिंसिपिया मैथेमेटिका (1687) में प्रकाशित, ये तीन नियम भौतिक पिंडों की गति को नियंत्रित करने वाले बलों का वर्णन करके क्लासिकल मैकेनिक्स की नींव बनाते हैं।",
+  "model_id": "sarvam-translate:v1",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "provider": "sarvam",
+    "chunk_count": 1,
+    "latency_ms": 1006,
+    "request_ids": [
+      "20261207_c3733588-8e8f-460a-aad0-ffa506b76262"
+    ],
+    "fallback_triggered": true,
+    "primary_provider_attempted": "granite"
+  },
+  "provider": "sarvam",
+  "fallback_triggered": true,
+  "fallback_reason": "IBM quota exhausted. Automatically switched to Sarvam AI.",
+  "primary_provider_attempted": "granite"
+}

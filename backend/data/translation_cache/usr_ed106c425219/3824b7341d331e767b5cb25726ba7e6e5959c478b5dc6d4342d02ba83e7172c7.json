@@ -1,0 +1,20 @@
+{
+  "translated_content": "क्लासिक मैकेनिक्स • संदर्भ शीट\nन्यूटन के गति के नियम",
+  "model_id": "sarvam-translate:v1",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "provider": "sarvam",
+    "chunk_count": 1,
+    "latency_ms": 726,
+    "request_ids": [
+      "20261207_02890b1c-61fe-411e-aa73-bcfa53162690"
+    ],
+    "fallback_triggered": true,
+    "primary_provider_attempted": "granite"
+  },
+  "provider": "sarvam",
+  "fallback_triggered": true,
+  "fallback_reason": "IBM quota exhausted. Automatically switched to Sarvam AI.",
+  "primary_provider_attempted": "granite"
+}

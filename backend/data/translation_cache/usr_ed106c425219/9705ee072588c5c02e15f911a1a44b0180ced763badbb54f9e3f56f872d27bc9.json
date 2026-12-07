@@ -1,0 +1,12 @@
+{
+  "translated_content": "•\t एक एजेंट, 100 कौशल। यह कौशल प्रारूप में फिट बैठता है क्योंकि एक ही कार्य के लिए कई वेरिएंट हैं।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 602,
+    "generated_token_count": 563,
+    "total_tokens": 1165,
+    "finish_reason": "stop"
+  }
+}

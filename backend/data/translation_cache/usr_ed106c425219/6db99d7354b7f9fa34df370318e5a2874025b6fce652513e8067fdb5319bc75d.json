@@ -1,0 +1,12 @@
+{
+  "translated_content": "गूगल एडीके मूल्यांकन फ्रेमवर्क10 तीन ट्रेजेक्ट्री स्कोरिंग मोड प्रदान करता है: एक्जैक्ट (सटीक",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 492,
+    "generated_token_count": 363,
+    "total_tokens": 855,
+    "finish_reason": "stop"
+  }
+}

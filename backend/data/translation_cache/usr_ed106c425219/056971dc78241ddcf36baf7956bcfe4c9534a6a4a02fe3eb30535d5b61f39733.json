@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\n•\\t परीक्षणीय विशिष्टता: आपको 3 सकारात्मक और 3 नकारात्मक ट्रिगर लिखने चाहिए।\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 489,
+    "generated_token_count": 291,
+    "total_tokens": 780,
+    "finish_reason": "stop"
+  }
+}

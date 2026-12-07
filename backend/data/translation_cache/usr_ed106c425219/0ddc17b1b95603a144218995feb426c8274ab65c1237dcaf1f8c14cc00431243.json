@@ -1,0 +1,12 @@
+{
+  "translated_content": "यदि एक एजेंट किसी गैर-तुच्छ, दोहराव वाले कार्य को सफलतापूर्वक निष्पादित करता है, तो आप नहीं चाहते कि उसे अगली बार प्रक्रिया को स्क्रैच से फिर से समझना पड़े। इसके बजाय, आप चाहते हैं कि एजेंट इस सफल रन से एक कौशल बनाएँ।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 546,
+    "generated_token_count": 626,
+    "total_tokens": 1172,
+    "finish_reason": "stop"
+  }
+}

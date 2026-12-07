@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\nअचानक गोद लेने की गति? हम मानते हैं कि एजेंट स्किल्स एआई में चार मुख्य घर्षण बिंदुओं को संबोधित करते हैं\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 560,
+    "generated_token_count": 675,
+    "total_tokens": 1235,
+    "finish_reason": "stop"
+  }
+}

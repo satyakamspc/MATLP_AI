@@ -1,0 +1,12 @@
+{
+  "translated_content": "टोकन विंडो को प्रदूषित नहीं करते हैं)।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 488,
+    "generated_token_count": 315,
+    "total_tokens": 803,
+    "finish_reason": "stop"
+  }
+}

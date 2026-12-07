@@ -1,0 +1,12 @@
+{
+  "translated_content": "पहले ध्यान केंद्रित करना है YAML फ्रंटमैटर, क्योंकि यह सक्रियण ट्रिगर है:",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 601,
+    "generated_token_count": 494,
+    "total_tokens": 1095,
+    "finish_reason": "stop"
+  }
+}

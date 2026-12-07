@@ -1,0 +1,12 @@
+{
+  "translated_content": "ट्रिगर पहला गेट है",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 564,
+    "generated_token_count": 561,
+    "total_tokens": 1125,
+    "finish_reason": "stop"
+  }
+}

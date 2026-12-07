@@ -1,0 +1,12 @@
+{
+  "translated_content": "लेखक: तन्वी सिंघल, गैब्रिएला हर्नांडेज़ लारियोस,\nदेवांशु डस, लवी निगम, और स्मिता कोलान",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 426,
+    "generated_token_count": 142,
+    "total_tokens": 568,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "translated_content": "F12 = −F21 (वस्तु 1 का 2 पर लगने वाला बल वस्तु 2 के 1 पर लगने वाले ऋणात्मक बल के बराबर है)",
+  "model_id": "sarvam-translate:v1",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "provider": "sarvam",
+    "chunk_count": 1,
+    "latency_ms": 874,
+    "request_ids": [
+      "20261207_6e0b3ce9-6131-4c40-94f9-29f3b9bd4fd5"
+    ],
+    "fallback_triggered": true,
+    "primary_provider_attempted": "granite"
+  },
+  "provider": "sarvam",
+  "fallback_triggered": true,
+  "fallback_reason": "IBM quota exhausted. Automatically switched to Sarvam AI.",
+  "primary_provider_attempted": "granite"
+}

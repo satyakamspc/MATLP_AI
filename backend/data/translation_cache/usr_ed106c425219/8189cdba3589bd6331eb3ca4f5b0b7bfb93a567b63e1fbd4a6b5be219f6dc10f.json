@@ -1,0 +1,12 @@
+{
+  "translated_content": "कार्य के बारे में सोचने के तरीके के बारे में सिखाता है। जब किसी Skill को डेटा की आवश्यकता होती है, तो यह एजेंट को एक टूल को कॉल करने के लिए कहता है, जो आमतौर पर",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 503,
+    "generated_token_count": 298,
+    "total_tokens": 801,
+    "finish_reason": "stop"
+  }
+}

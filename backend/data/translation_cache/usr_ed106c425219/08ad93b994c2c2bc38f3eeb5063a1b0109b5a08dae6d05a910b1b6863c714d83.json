@@ -1,0 +1,12 @@
+{
+  "translated_content": "कार्य: ब्रीफ़ से प्रस्तुतीकरण तैयार करना और कंपनी की शैली का पालन करना, पार्सिंग",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 365,
+    "generated_token_count": 83,
+    "total_tokens": 448,
+    "finish_reason": "stop"
+  }
+}

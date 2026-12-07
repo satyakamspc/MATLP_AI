@@ -1,0 +1,20 @@
+{
+  "translated_content": "उदाहरण: एक रॉकेट गर्म निकास गैसों को नीचे की ओर निकालकर ऊपर की ओर त्वरित होता है; गैसें रॉकेट को समान ऊपर की ओर धकेलती हैं।",
+  "model_id": "sarvam-translate:v1",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "provider": "sarvam",
+    "chunk_count": 1,
+    "latency_ms": 795,
+    "request_ids": [
+      "20261207_9d9237e7-d5d2-463b-b5c0-0dc856f85e06"
+    ],
+    "fallback_triggered": true,
+    "primary_provider_attempted": "granite"
+  },
+  "provider": "sarvam",
+  "fallback_triggered": true,
+  "fallback_reason": "IBM quota exhausted. Automatically switched to Sarvam AI.",
+  "primary_provider_attempted": "granite"
+}

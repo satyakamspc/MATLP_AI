@@ -1,0 +1,12 @@
+{
+  "translated_content": "[संगठन] नीचे स्क्रॉल करें और जाने का व्यवहार बदलें और नीचे दिए गए प्रॉम्प्ट दें।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 324,
+    "generated_token_count": 90,
+    "total_tokens": 414,
+    "finish_reason": "stop"
+  }
+}

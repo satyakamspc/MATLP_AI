@@ -1,0 +1,12 @@
+{
+  "translated_content": "कुछ मल्टी-एजेंटिक आर्किटेक्चर में, परिभाषा के अनुसार, प्रत्येक सब-एजेंट पहले से ही एक विशेषज्ञ होता है। एक",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 580,
+    "generated_token_count": 703,
+    "total_tokens": 1283,
+    "finish_reason": "stop"
+  }
+}

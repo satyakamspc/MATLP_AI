@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\nएजेंट कौशल\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 558,
+    "generated_token_count": 543,
+    "total_tokens": 1101,
+    "finish_reason": "stop"
+  }
+}

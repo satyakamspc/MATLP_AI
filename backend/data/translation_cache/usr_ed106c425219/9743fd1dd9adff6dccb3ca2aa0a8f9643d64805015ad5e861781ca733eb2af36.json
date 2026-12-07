@@ -1,0 +1,12 @@
+{
+  "translated_content": "चित्र 2: यह दृश्य गेटकीपिंग तंत्र को उजागर करता है। मेटाडाटा एक पतली रूटिंग परत के रूप में कार्य करता है,",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 564,
+    "generated_token_count": 561,
+    "total_tokens": 1125,
+    "finish_reason": "stop"
+  }
+}

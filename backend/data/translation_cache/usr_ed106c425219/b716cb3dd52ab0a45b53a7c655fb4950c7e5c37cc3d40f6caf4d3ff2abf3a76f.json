@@ -1,0 +1,12 @@
+{
+  "translated_content": "आउटपुट को स्केल पर स्कोर करने के लिए जज का उपयोग करते समय, दो अनिवार्य बातों को याद रखें: रेफरेंस और वास्तविक आउटपुट की स्थिति को स्वैप करें ताकि क्रम पूर्वाग्रह समाप्त हो सके, और मानव रेटिंग्स के खिलाफ कैलिब्रेट करें",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 559,
+    "generated_token_count": 542,
+    "total_tokens": 1101,
+    "finish_reason": "stop"
+  }
+}

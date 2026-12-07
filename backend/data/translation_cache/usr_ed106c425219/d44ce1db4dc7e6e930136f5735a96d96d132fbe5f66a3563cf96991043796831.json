@@ -1,0 +1,12 @@
+{
+  "translated_content": "यहीं से चीजें थोड़ी सूक्ष्म हो जाती हैं, और यह स्किल्स की विस्फोटक",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 607,
+    "generated_token_count": 571,
+    "total_tokens": 1178,
+    "finish_reason": "stop"
+  }
+}

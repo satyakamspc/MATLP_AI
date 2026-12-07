@@ -1,0 +1,12 @@
+{
+  "translated_content": "शर्तें जो हर कौशल को अपने पुस्तकालय में जगह बनाने से पहले पास करनी चाहिए।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 594,
+    "generated_token_count": 648,
+    "total_tokens": 1242,
+    "finish_reason": "stop"
+  }
+}

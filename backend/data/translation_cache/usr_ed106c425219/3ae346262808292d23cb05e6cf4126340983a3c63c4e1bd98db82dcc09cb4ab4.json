@@ -1,0 +1,12 @@
+{
+  "translated_content": "कौशल विकास के प्रारंभिक चरण में मार्गदर्शन के लिए 'न करें' सूची)1",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 451,
+    "generated_token_count": 142,
+    "total_tokens": 593,
+    "finish_reason": "stop"
+  }
+}

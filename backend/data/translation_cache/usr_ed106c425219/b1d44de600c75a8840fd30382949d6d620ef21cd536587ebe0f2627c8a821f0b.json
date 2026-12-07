@@ -1,0 +1,20 @@
+{
+  "translated_content": "पहली दिशा पर निर्देश। क्योंकि ये बल दो अलग-अलग वस्तुओं पर कार्य करते हैं, इसलिए वे कभी भी एक दूसरे को रद्द नहीं करते।",
+  "model_id": "sarvam-translate:v1",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "provider": "sarvam",
+    "chunk_count": 1,
+    "latency_ms": 819,
+    "request_ids": [
+      "20261207_cdc288fa-f29a-4f1c-861e-515a442358aa"
+    ],
+    "fallback_triggered": true,
+    "primary_provider_attempted": "granite"
+  },
+  "provider": "sarvam",
+  "fallback_triggered": true,
+  "fallback_reason": "IBM quota exhausted. Automatically switched to Sarvam AI.",
+  "primary_provider_attempted": "granite"
+}

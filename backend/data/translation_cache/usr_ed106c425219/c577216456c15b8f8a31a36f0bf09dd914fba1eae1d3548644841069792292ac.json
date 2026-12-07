@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\nविश्वसनीय। प्रक्रियाएँ वर्जन नियंत्रण में रहती हैं। 101वें वेरिएंट जोड़ना एक नया फ़ोल्डर है, नया तैनाती नहीं।\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 615,
+    "generated_token_count": 603,
+    "total_tokens": 1218,
+    "finish_reason": "stop"
+  }
+}

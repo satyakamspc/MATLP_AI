@@ -1,0 +1,12 @@
+{
+  "translated_content": "लैटिट्यूड के विश्लेषण (मार्च 2026)9 ने पाया कि फाइनल-आउटपुट-केवल स्कोरिंग 20% से 40%",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 559,
+    "generated_token_count": 542,
+    "total_tokens": 1101,
+    "finish_reason": "stop"
+  }
+}

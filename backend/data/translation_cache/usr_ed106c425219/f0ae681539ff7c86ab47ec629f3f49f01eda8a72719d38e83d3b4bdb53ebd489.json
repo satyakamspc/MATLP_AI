@@ -1,0 +1,12 @@
+{
+  "translated_content": "अंतिम निर्णय लेने के लिए अलग-अलग प्रदर्शन (अनुभाग 4 में मूल्यांकन को कवर किया गया है)",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 465,
+    "generated_token_count": 198,
+    "total_tokens": 663,
+    "finish_reason": "stop"
+  }
+}

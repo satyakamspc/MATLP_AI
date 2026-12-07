@@ -1,0 +1,20 @@
+{
+  "translated_content": "एक स्थिर वस्तु स्थिर रहती है, और गतिमान वस्तु एक स्थिर वेग से चलती रहती है।",
+  "model_id": "sarvam-translate:v1",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "provider": "sarvam",
+    "chunk_count": 1,
+    "latency_ms": 802,
+    "request_ids": [
+      "20261207_ad085155-f217-41ed-9a40-ccdb5e71845d"
+    ],
+    "fallback_triggered": true,
+    "primary_provider_attempted": "granite"
+  },
+  "provider": "sarvam",
+  "fallback_triggered": true,
+  "fallback_reason": "IBM quota exhausted. Automatically switched to Sarvam AI.",
+  "primary_provider_attempted": "granite"
+}

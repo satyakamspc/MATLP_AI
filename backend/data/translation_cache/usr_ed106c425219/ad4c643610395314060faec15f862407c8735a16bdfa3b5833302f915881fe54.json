@@ -1,0 +1,12 @@
+{
+  "translated_content": "जब आपके पास वास्तविक समानांतरता, वास्तविक",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 576,
+    "generated_token_count": 539,
+    "total_tokens": 1115,
+    "finish_reason": "stop"
+  }
+}

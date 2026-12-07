@@ -1,0 +1,12 @@
+{
+  "translated_content": "सामान्य-उद्देश्यीय एजेंट विभिन्न चीजों में एक विशेषज्ञ बनने के लिए लचीलापन रखता है, के डिज़ाइन द्वारा।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 580,
+    "generated_token_count": 703,
+    "total_tokens": 1283,
+    "finish_reason": "stop"
+  }
+}

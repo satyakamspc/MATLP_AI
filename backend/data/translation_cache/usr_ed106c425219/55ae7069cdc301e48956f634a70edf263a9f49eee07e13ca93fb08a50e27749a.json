@@ -1,0 +1,12 @@
+{
+  "translated_content": "53% आधार रेखा के खिलाफ 100% पास दर हासिल कर चुकी है। यह सुदृढ़ करता है कि कौशल को संकरा, क्रिया-विशिष्ट कार्यप्रवाहों के लिए आरक्षित किया जाना चाहिए, जबकि वैश्विक संदर्भ को बनाए रखा जाना चाहिए",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 583,
+    "generated_token_count": 660,
+    "total_tokens": 1243,
+    "finish_reason": "stop"
+  }
+}

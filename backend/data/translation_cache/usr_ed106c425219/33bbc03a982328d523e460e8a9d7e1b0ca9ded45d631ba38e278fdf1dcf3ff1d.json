@@ -1,0 +1,12 @@
+{
+  "translated_content": "आउटपुट गुणवत्ता और टूल प्रक्षेपवक्र\n19",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 474,
+    "generated_token_count": 204,
+    "total_tokens": 678,
+    "finish_reason": "stop"
+  }
+}

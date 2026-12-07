@@ -1,0 +1,12 @@
+{
+  "translated_content": "स्टेप-15   नीचे दिए गए लिंक से दस्तावेज़ डाउनलोड करें और यहाँ दस्तावेज़ अपलोड करें और [संगठन] पर क्लिक करें।\n[PERSON_9] रेसिपी PDF [URL] से\n[संगठन]/view?usp=sharing",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 360,
+    "generated_token_count": 155,
+    "total_tokens": 515,
+    "finish_reason": "stop"
+  }
+}

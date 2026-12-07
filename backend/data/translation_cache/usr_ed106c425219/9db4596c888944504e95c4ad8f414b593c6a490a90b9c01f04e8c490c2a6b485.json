@@ -1,0 +1,12 @@
+{
+  "translated_content": "आप स्किल फ़ोल्डर को एक विशिष्ट छिपी हुई डायरेक्ट्री में ड्रॉप या इंस्टॉल करते हैं और एजेंट इसे उठा लेता है।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 567,
+    "generated_token_count": 604,
+    "total_tokens": 1171,
+    "finish_reason": "stop"
+  }
+}

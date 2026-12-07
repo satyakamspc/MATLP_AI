@@ -1,0 +1,12 @@
+{
+  "translated_content": "ये प्लेटफ़ॉर्म आपको अपने स्किल फ़ोल्डर को सीधे एक दृश्य यूआई रजिस्ट्री के माध्यम से इंस्टॉल, अपलोड या मैनेज करने की अनुमति देते हैं, जिसमें केवल कुछ क्लिक्स लगते हैं, जो आपके पूरे टीम के लिए पीछे की ओर रूटिंग को संभालता है।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 497,
+    "generated_token_count": 330,
+    "total_tokens": 827,
+    "finish_reason": "stop"
+  }
+}

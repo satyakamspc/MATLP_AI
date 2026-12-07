@@ -1,0 +1,12 @@
+{
+  "translated_content": "इन चुनौतियों का समाधान करने के लिए, रेस्टोरेंट एक पुनर्प्राप्ति-वर्धित जनन ([ORGANIZATION]) आधारित [ORGANIZATION] का विकास करना चाहता है [PERSON_3] का उपयोग करके।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 328,
+    "generated_token_count": 140,
+    "total_tokens": 468,
+    "finish_reason": "stop"
+  }
+}

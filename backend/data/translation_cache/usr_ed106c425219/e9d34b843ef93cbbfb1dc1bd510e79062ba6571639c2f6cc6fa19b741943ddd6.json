@@ -1,0 +1,12 @@
+{
+  "translated_content": "रिपोर्ट तैयार करना और टीम द्वारा नए कार्यों को स्वचालित करने के लिए लंबी पूंछ वाले समान कार्यों को संभालना",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 457,
+    "generated_token_count": 170,
+    "total_tokens": 627,
+    "finish_reason": "stop"
+  }
+}

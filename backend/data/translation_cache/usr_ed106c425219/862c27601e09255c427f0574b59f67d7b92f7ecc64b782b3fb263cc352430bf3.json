@@ -1,0 +1,12 @@
+{
+  "translated_content": "उसके नीचे कुछ विशेषज्ञ उप-एजेंटों को डिस्पैच कर रहा है। आप फिर अनिद्रा घंटे बिताएंगे",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 530,
+    "generated_token_count": 445,
+    "total_tokens": 975,
+    "finish_reason": "stop"
+  }
+}

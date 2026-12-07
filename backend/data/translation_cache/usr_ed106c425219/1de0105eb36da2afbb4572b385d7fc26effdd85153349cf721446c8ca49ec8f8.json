@@ -1,0 +1,12 @@
+{
+  "translated_content": "\\n1. बहुत से निर्देश, खराब परिणाम। आपके दिमाग में आने वाले हर निर्देश को एकल सिस्टम प्रॉम्प्ट में डंप करने से बड़े भाषा मॉडल (एलएलएम) प्रदर्शन में गिरावट आती है, जिसे संदर्भ रोट कहा जाता है। स्किल्स इसे तब ही लोड करके हल करते हैं जब उनकी आवश्यकता हो। अनुभाग\\n",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 560,
+    "generated_token_count": 675,
+    "total_tokens": 1235,
+    "finish_reason": "stop"
+  }
+}

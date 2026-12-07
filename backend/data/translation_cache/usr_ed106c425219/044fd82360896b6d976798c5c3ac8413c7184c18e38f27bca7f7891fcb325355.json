@@ -1,0 +1,12 @@
+{
+  "translated_content": "अब यह है: आप कैसे जानते हैं कि वे वास्तव में काम करते हैं? कौशल कैसे विफल होते हैं, उनका परीक्षण कैसे करें, और चार",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 594,
+    "generated_token_count": 648,
+    "total_tokens": 1242,
+    "finish_reason": "stop"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "translated_content": "नोट :- [संगठन]\nटूलसेट - अपने एजेंट को कार्य करने में सहायता करने के लिए उपकरण और अन्य एजेंट जोड़ें।\nटूल्स - अपने एजेंट को अपने संगठन के उपकरणों तक पहुँच प्रदान करें ताकि वह कार्य पूरा कर सके\n[संगठन] एजेंट जिन्हें आपका एजेंट कार्य सौंप सकता है।",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 368,
+    "generated_token_count": 258,
+    "total_tokens": 626,
+    "finish_reason": "stop"
+  }
+}

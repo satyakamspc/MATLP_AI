@@ -1,0 +1,12 @@
+{
+  "translated_content": "संदर्भ ऋण और बुद्धिमत्ता को बाईं ओर स्थानांतरित करना\b\n38",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 483,
+    "generated_token_count": 228,
+    "total_tokens": 711,
+    "finish_reason": "stop"
+  }
+}

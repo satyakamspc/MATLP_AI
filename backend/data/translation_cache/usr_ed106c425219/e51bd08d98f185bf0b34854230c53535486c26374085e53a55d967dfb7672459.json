@@ -1,0 +1,12 @@
+{
+  "translated_content": "• शेफ के प्रश्नों का उत्तर दें जो तैयारी विधियों, सामग्री, पकाने की तकनीकों और परोसने के शैलियों से संबंधित हों",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 331,
+    "generated_token_count": 111,
+    "total_tokens": 442,
+    "finish_reason": "stop"
+  }
+}

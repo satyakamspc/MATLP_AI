@@ -1,0 +1,12 @@
+{
+  "translated_content": "• स्वाद और तैयारी में संगति बनाए रखें",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 332,
+    "generated_token_count": 45,
+    "total_tokens": 377,
+    "finish_reason": "stop"
+  }
+}

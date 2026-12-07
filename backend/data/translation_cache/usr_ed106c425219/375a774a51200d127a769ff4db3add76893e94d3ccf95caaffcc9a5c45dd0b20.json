@@ -1,0 +1,12 @@
+{
+  "translated_content": "सारणी 1: मूल्यांकन टूलकिट, पूर्ण कोवरेज के लिए डिज़ाइन किए गए पाँच पूरक परीक्षण पैटर्न को रेखांकित करता है",
+  "model_id": "ibm/granite-4-h-small",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "input_token_count": 419,
+    "generated_token_count": 123,
+    "total_tokens": 542,
+    "finish_reason": "stop"
+  }
+}

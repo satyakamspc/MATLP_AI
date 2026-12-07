@@ -1,0 +1,20 @@
+{
+  "translated_content": "किसी वस्तु का त्वरण उस पर लगने वाले शुद्ध बल के सीधे आनुपातिक होता है और व्युत्क्रमानुपाती होता है।",
+  "model_id": "sarvam-translate:v1",
+  "prompt_version": "academic-tx-v1.0.0",
+  "glossary_version": "v0_empty",
+  "token_usage": {
+    "provider": "sarvam",
+    "chunk_count": 1,
+    "latency_ms": 918,
+    "request_ids": [
+      "20261207_32479bc2-d60d-4514-b4a3-08ef3ede0be5"
+    ],
+    "fallback_triggered": true,
+    "primary_provider_attempted": "granite"
+  },
+  "provider": "sarvam",
+  "fallback_triggered": true,
+  "fallback_reason": "IBM quota exhausted. Automatically switched to Sarvam AI.",
+  "primary_provider_attempted": "granite"
+}
