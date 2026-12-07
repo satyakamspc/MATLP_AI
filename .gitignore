@@ -27,6 +27,8 @@ frontend/.env.*
 *.sqlite3
 data/*
 !data/.gitkeep
+backend/data/*
+!backend/data/.gitkeep
 
 # Frontend build & dependencies
 frontend/node_modules/

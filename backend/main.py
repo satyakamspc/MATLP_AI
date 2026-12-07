@@ -2,11 +2,12 @@
 
 import re
 import time
+from pathlib import Path
 from uuid import uuid4
 
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
 
 from backend.api.dependencies import get_app_settings
 from backend.api.routes.admin import router as admin_router
@@ -124,6 +125,21 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.include_router(learning_router)
     app.include_router(reconstruction_router)
     app.include_router(voice_router)
+
+    # In container deployments, serve the built SPA from the same origin as the API.
+    frontend_dist = Path(__file__).resolve().parents[1] / "frontend" / "dist"
+    frontend_index = frontend_dist / "index.html"
+    if frontend_index.is_file():
+        @app.get("/{frontend_path:path}", include_in_schema=False)
+        async def serve_frontend(frontend_path: str):
+            if frontend_path == "health" or frontend_path.startswith("api/"):
+                return JSONResponse(status_code=404, content={"detail": "Not Found"})
+            root = frontend_dist.resolve()
+            candidate = (root / frontend_path).resolve()
+            if candidate.is_relative_to(root) and candidate.is_file():
+                return FileResponse(candidate)
+            return FileResponse(frontend_index)
+
     return app
 
 
