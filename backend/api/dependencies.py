@@ -350,7 +350,10 @@ def get_embedding_provider(
     """Provide cached SentenceTransformer multilingual embedding provider."""
     return SentenceTransformerEmbeddingProvider(
         model_name=settings.embedding_model_name,
-        local_files_only=settings.app_env.strip().lower() == "production",
+        # Railway's trial image export cannot reliably bundle the 470 MB model.
+        # Allow the provider to fetch it once into HF_HOME on first use; its
+        # in-process model cache handles subsequent requests.
+        local_files_only=False,
     )
 
 

@@ -26,8 +26,7 @@ WORKDIR /app
 COPY pyproject.toml README.md ./
 COPY backend/ ./backend/
 RUN pip install --no-cache-dir . \
-    && python -m spacy download en_core_web_sm \
-    && python -c "from huggingface_hub import snapshot_download; snapshot_download(repo_id='sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2')"
+    && python -m spacy download en_core_web_sm
 COPY --from=frontend-build /build/frontend/dist ./frontend/dist
 
 EXPOSE 8080
