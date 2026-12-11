@@ -1,5 +1,21 @@
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import remarkMath from "remark-math";
+import rehypeKatex from "rehype-katex";
+import "katex/dist/katex.min.css";
+
+function normalizeMathDelimiters(value) {
+  let text = String(value ?? "");
+  const normalizeLatex = (formula) => formula.replace(/\\\\(?=[A-Za-z])/g, "\\");
+
+  // Groq sometimes returns JSON-escaped LaTeX delimiters (\\(...\\)) verbatim.
+  text = text
+    .replace(/\\\\\[([\s\S]*?)\\\\\]/g, (_, formula) => `$$${normalizeLatex(formula.trim())}$$`)
+    .replace(/\\\\\((.*?)\\\\\)/g, (_, formula) => `$${normalizeLatex(formula.trim())}$`)
+    .replace(/\\\[([\s\S]*?)\\\]/g, (_, formula) => `$$${normalizeLatex(formula.trim())}$$`)
+    .replace(/\\\((.*?)\\\)/g, (_, formula) => `$${normalizeLatex(formula.trim())}$`);
+  return text;
+}
 
 const markdownComponents = {
   h1: ({ children }) => <h1 className="text-lg font-bold text-[var(--text-primary)]">{children}</h1>,
@@ -26,8 +42,8 @@ const markdownComponents = {
 export function AssistantMarkdown({ children }) {
   return (
     <div className="space-y-2 break-words">
-      <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
-        {String(children ?? "")}
+      <ReactMarkdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]} components={markdownComponents}>
+        {normalizeMathDelimiters(children)}
       </ReactMarkdown>
     </div>
   );

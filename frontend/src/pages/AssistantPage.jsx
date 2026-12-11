@@ -446,9 +446,14 @@ export function AssistantPage() {
                       {formatAssistantProviderLabel(msg)}
                     </span>) : null}
                   {msg.insufficient_evidence ? (<span className="rounded bg-[var(--status-warning-bg)] px-2 py-0.5 text-[10px] font-semibold text-[var(--status-warning)]">
-                      Insufficient Document Evidence
+                      Limited document support
                     </span>) : null}
                 </div>
+                {msg.insufficient_evidence ? (
+                  <p className="text-xs leading-relaxed text-[var(--status-warning)]">
+                    This may include general learning context; it isn’t fully verified against passages in your document.
+                  </p>
+                ) : null}
                 <AssistantMarkdown>{msg.content}</AssistantMarkdown>
                 {msg.citations.length > 0 ? (<div className="flex flex-wrap gap-2 pt-1">
                     {msg.citations.map((cit) => (<Link key={cit.citation_id} to={`/documents/${cit.document_id}?page=${cit.page_number}&block=${cit.block_id}`} className="inline-flex items-center gap-1 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-card)] px-2.5 py-1 text-[11px] text-[var(--status-success)] hover:border-[var(--border-accent)]">

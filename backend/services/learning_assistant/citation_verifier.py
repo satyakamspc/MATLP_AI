@@ -116,6 +116,12 @@ class CitationVerifier:
                 limitations.append("no_matching_document_passages_retrieved")
             else:
                 limitations.append("model_response_did_not_attach_verifiable_chunk_citations")
+        elif insufficient and answer:
+            # Keep useful general teaching context, but never present it as if the
+            # selected document fully supports the whole answer.
+            disclaimer = "Some parts of this explanation are general context and aren't fully supported by the retrieved document passages."
+            if disclaimer.casefold() not in answer.casefold():
+                answer = f"_{disclaimer}_\n\n{answer}"
 
         return VerifiedAssistantPayload(
             answer=answer,
