@@ -6,6 +6,7 @@ import { documentService, learningService, ragService, translationService } from
 import { EmptyState, LoadingState } from "../components/FeedbackPrimitives";
 import { LearningVoiceInput } from "../components/LearningVoiceInput";
 import { DocumentUploadDialog } from "../components/DocumentUploadDialog";
+import { AssistantMarkdown } from "../components/AssistantMarkdown";
 import { useAuth } from "../contexts/AuthContext";
 import { useToast } from "../contexts/ToastContext";
 import { formatAssistantProviderLabel } from "../utils/translationProvider";
@@ -77,14 +78,17 @@ export function AssistantPage() {
         void loadInitial();
     }, [loadInitial, sessionRevision]);
     useEffect(() => {
+        let active = true;
         if (!selectedDocId) {
             setIndexStatus(null);
-            return;
+            return () => { active = false; };
         }
+        setIndexStatus(null);
         ragService
             .status(selectedDocId)
-            .then(setIndexStatus)
-            .catch(() => setIndexStatus(null));
+            .then((status) => { if (active) setIndexStatus(status); })
+            .catch(() => { if (active) setIndexStatus(null); });
+        return () => { active = false; };
     }, [selectedDocId]);
     const filteredConversations = useMemo(() => {
         const q = convSearch.trim().toLowerCase();
@@ -198,12 +202,24 @@ export function AssistantPage() {
     };
     const handleSend = async (e) => {
         e?.preventDefault();
+        if (sending)
+            return;
         const trimmed = prompt.trim();
         if (!trimmed || !selectedDocId)
             return;
         setSending(true);
         dismissByKey("assistant-error");
         try {
+            if (!indexStatus || indexStatus.status !== "completed") {
+                setIndexing(true);
+                try {
+                    const indexed = await ragService.index(selectedDocId, "en");
+                    setIndexStatus(indexed.record);
+                }
+                finally {
+                    setIndexing(false);
+                }
+            }
             if (mode === "chapter_summary") {
                 const sum = await learningService.summarize(selectedDocId, { answer_language: answerLang });
                 setUtilityResult(sum);
@@ -242,16 +258,44 @@ export function AssistantPage() {
                     learning_mode: mode,
                     preferred_answer_language: answerLang,
                 });
-                const refreshed = await learningService.listConversations();
-                setConversations(refreshed.conversations);
+                setConversations((current) => [{
+                    conversation_id: targetConv.conversation_id,
+                    document_id: targetConv.document_id,
+                    title: targetConv.title,
+                    learning_mode: targetConv.learning_mode,
+                    preferred_answer_language: targetConv.preferred_answer_language,
+                    message_count: 0,
+                    created_at: targetConv.created_at,
+                    updated_at: targetConv.updated_at,
+                }, ...current]);
             }
             const sentMsg = await learningService.sendMessage(targetConv.conversation_id, {
                 question: trimmed,
                 learning_mode: mode,
                 answer_language: answerLang,
             });
-            const updated = await learningService.getConversation(targetConv.conversation_id);
+            const createdAt = sentMsg.created_at ?? new Date().toISOString();
+            const userMessage = {
+                message_id: `local-${sentMsg.message_id}`,
+                conversation_id: targetConv.conversation_id,
+                role: "user",
+                content: trimmed,
+                learning_mode: sentMsg.learning_mode ?? mode,
+                question_language: sentMsg.question_language ?? "en",
+                answer_language: sentMsg.answer_language ?? answerLang,
+                created_at: createdAt,
+            };
+            const updated = {
+                ...targetConv,
+                learning_mode: mode,
+                preferred_answer_language: answerLang,
+                messages: [...(targetConv.messages ?? []), userMessage, sentMsg],
+                updated_at: createdAt,
+            };
             setActiveConv(updated);
+            setConversations((current) => current.map((conversation) => conversation.conversation_id === updated.conversation_id
+                ? { ...conversation, message_count: (conversation.message_count ?? 0) + 2, updated_at: createdAt }
+                : conversation));
             setPrompt("");
             setUtilityResult(null);
             if (sentMsg?.fallback_triggered) {
@@ -405,9 +449,7 @@ export function AssistantPage() {
                       Insufficient Document Evidence
                     </span>) : null}
                 </div>
-                <p className="whitespace-pre-wrap text-sm leading-relaxed text-[var(--text-primary)]">
-                  {msg.content}
-                </p>
+                <AssistantMarkdown>{msg.content}</AssistantMarkdown>
                 {msg.citations.length > 0 ? (<div className="flex flex-wrap gap-2 pt-1">
                     {msg.citations.map((cit) => (<Link key={cit.citation_id} to={`/documents/${cit.document_id}?page=${cit.page_number}&block=${cit.block_id}`} className="inline-flex items-center gap-1 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-card)] px-2.5 py-1 text-[11px] text-[var(--status-success)] hover:border-[var(--border-accent)]">
                         <span>
@@ -429,9 +471,7 @@ export function AssistantPage() {
                     {formatAssistantProviderLabel(utilityResult)}
                   </span>) : null}
               </div>
-              <p className="whitespace-pre-wrap text-sm leading-relaxed text-[var(--text-primary)]">
-                {utilityResult.answer}
-              </p>
+              <AssistantMarkdown>{utilityResult.answer}</AssistantMarkdown>
               {utilityResult.citations.length > 0 ? (<div className="flex flex-wrap gap-2">
                   {utilityResult.citations.map((cit) => (<Link key={cit.citation_id} to={`/documents/${cit.document_id}?page=${cit.page_number}&block=${cit.block_id}`} className="inline-flex items-center gap-1 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-card)] px-2.5 py-1 text-[11px] text-[var(--status-success)] hover:border-[var(--border-accent)]">
                       <span>
@@ -442,6 +482,11 @@ export function AssistantPage() {
                     </Link>))}
                 </div>) : null}
             </article>) : null}
+
+          {sending ? (<div role="status" aria-live="polite" className="flex items-center gap-2 px-1 py-2 text-xs text-[var(--text-secondary)]">
+              <span className="h-2 w-2 animate-pulse rounded-full bg-[var(--accent-primary)]" aria-hidden="true"/>
+              {indexing ? "Preparing your document for study…" : "Reading your document and preparing a clear answer…"}
+            </div>) : null}
         </div>
 
         {/* Prompt Composer */}

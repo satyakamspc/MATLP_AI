@@ -45,7 +45,7 @@ _MODE_INSTRUCTIONS: dict[LearningMode, str] = {
 class LearningPromptBuilder:
     """Builds grounded, multilingual, mode-aware prompts for IBM Granite."""
 
-    prompt_version = "learning-assistant-v1.0.0"
+    prompt_version = "learning-assistant-v1.1.0"
 
     def build_prompt(self, *, ctx: LearningContext, num_questions: int = 3) -> str:
         ans_cap = LanguageCapabilityRegistry.get(ctx.answer_language)
@@ -130,7 +130,8 @@ class LearningPromptBuilder:
             "3. If retrieved evidence is insufficient to answer, set 'insufficient_evidence': true and explain clearly what is missing without fabricating document facts or citations.\n"
             "4. Distinguish document evidence from general background knowledge ('general_context_notes').\n"
             "5. Preserve mathematical equations, variable symbols, chemical formulas, units, and code verbatim.\n"
-            "6. Respond ONLY with valid JSON matching:\n"
+            "6. Format the 'answer' field for easy reading with Markdown: keep paragraphs short, use headings for multi-part explanations, numbered steps for procedures, bullets for lists, and bold key terms. Keep equations on their own line and preserve symbols and units. Do not use raw HTML.\n"
+            "7. Respond ONLY with valid JSON matching:\n"
             f"{json_contract}\n\n"
             f"GLOSSARY:\n{glossary_block}\n\n"
             f"PAGE EQUATIONS:\n{eq_block}\n\n"

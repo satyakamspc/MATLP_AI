@@ -237,7 +237,7 @@ class Settings(BaseSettings):
         validation_alias=AliasChoices("MATLP_TRANSLATION_PROVIDER", "TRANSLATION_PROVIDER"),
     )
     watsonx_quota_cooldown_seconds: int = Field(
-        default=300,
+        default=21600,
         ge=10,
         le=86400,
         validation_alias=AliasChoices(
