@@ -338,11 +338,11 @@ class FeatureProviderRegistry:
         FeatureRoutingSpec(
             feature_key="rag_embeddings",
             display_name="Vector Embeddings & Hybrid RAG Indexing",
-            primary_provider="sentence_transformers_local",
+            primary_provider="fastembed_onnx_local",
             fallback_provider=None,
             supports_fallback=False,
             category="local_embeddings",
-            reason_if_no_fallback="Requires fixed 384-d SentenceTransformer vector space compatible with stored ChromaDB embeddings; BM25 lexical matching remains active alongside vectors.",
+            reason_if_no_fallback="Uses fixed 384-d quantized FastEmbed ONNX vectors; BM25 lexical matching remains active alongside semantic vectors.",
         ),
         FeatureRoutingSpec(
             feature_key="ocr_extraction",

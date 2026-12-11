@@ -16,6 +16,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     STORAGE_ROOT=/app/data \
     CHROMA_PERSIST_DIR=/app/data/chroma \
     HF_HOME=/opt/huggingface \
+    FASTEMBED_CACHE_PATH=/opt/fastembed \
     TOKENIZERS_PARALLELISM=false
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -26,7 +27,8 @@ WORKDIR /app
 COPY pyproject.toml README.md ./
 COPY backend/ ./backend/
 RUN pip install --no-cache-dir . \
-    && python -m spacy download en_core_web_sm
+    && python -m spacy download en_core_web_sm \
+    && python -c "from fastembed import TextEmbedding; TextEmbedding(model_name='sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2', cache_dir='/opt/fastembed')"
 COPY --from=frontend-build /build/frontend/dist ./frontend/dist
 
 EXPOSE 8080

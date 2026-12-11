@@ -36,7 +36,7 @@
 
 7. **Module 5 — Multilingual RAG (`backend/services/rag/`)**
    - `StructureAwareChunker` builds chunks along heading/section, definition, equation+explanation, and Markdown table-row boundaries while preserving `source_block_id`, `page_number`, `section_path`, `bounding_box`, `content_language`, `translation_id`, and `provenance` (`original`, `ocr_raw`, `ocr_corrected`, `translated`, `glossary`).
-   - `SentenceTransformerEmbeddingProvider` caches `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` (~470 MB, 384-d, CPU/Apple Silicon MPS) in process memory and is swappable via `EMBEDDING_MODEL_NAME` and `EmbeddingProviderProtocol`. Known limitation: Odia (`or`) and Assamese (`as`) are outside MiniLM's primary pretraining languages; hybrid BM25 lexical matching + translated pivot chunks mitigate coverage gaps.
+   - `FastEmbedEmbeddingProvider` caches quantized ONNX inference for `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` (384-d) in process memory and is swappable via `EMBEDDING_MODEL_NAME` and `EmbeddingProviderProtocol`. The runtime and the model are CPU-friendly for small containers. Known limitation: Odia (`or`) and Assamese (`as`) are outside MiniLM's primary pretraining languages; hybrid BM25 lexical matching + translated pivot chunks mitigate coverage gaps.
    - `ChromaVectorStore` persists vectors in ChromaDB (`CHROMA_PERSIST_DIR`), replacing all chunks for `(document_id, owner_scope)` on re-index so stale chunks never leak, and `RagService` computes a content fingerprint to flag `needs_reindex` after OCR corrections or translation updates.
 
 8. **Module 6 — Document-Aware Learning Assistant (`backend/services/learning_assistant/`)**

@@ -17,7 +17,7 @@ from backend.core.interfaces import (
 )
 from backend.core.security_middleware import InMemoryRateLimiter
 from backend.db.session import DatabaseManager, get_database_manager
-from backend.integrations.embeddings.sentence_transformer import SentenceTransformerEmbeddingProvider
+from backend.integrations.embeddings.fastembed import FastEmbedEmbeddingProvider
 from backend.integrations.groq import GroqChatClient
 from backend.integrations.ocr.tesseract_engine import TesseractOcrEngine
 from backend.integrations.sarvam import SarvamTranslateClient
@@ -347,13 +347,9 @@ def get_translation_pipeline(
 def get_embedding_provider(
     settings: Settings = Depends(get_app_settings),
 ) -> EmbeddingProviderProtocol:
-    """Provide cached SentenceTransformer multilingual embedding provider."""
-    return SentenceTransformerEmbeddingProvider(
+    """Provide cached quantized multilingual FastEmbed provider."""
+    return FastEmbedEmbeddingProvider(
         model_name=settings.embedding_model_name,
-        # Railway's trial image export cannot reliably bundle the 470 MB model.
-        # Allow the provider to fetch it once into HF_HOME on first use; its
-        # in-process model cache handles subsequent requests.
-        local_files_only=False,
     )
 
 

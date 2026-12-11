@@ -1,13 +1,13 @@
 """Multilingual embedding providers."""
 
-from backend.integrations.embeddings.sentence_transformer import (
+from backend.integrations.embeddings.fastembed import (
     DeterministicTestEmbeddingProvider,
     EmbeddingModelUnavailableError,
-    SentenceTransformerEmbeddingProvider,
+    FastEmbedEmbeddingProvider,
 )
 
 __all__ = [
     "DeterministicTestEmbeddingProvider",
     "EmbeddingModelUnavailableError",
-    "SentenceTransformerEmbeddingProvider",
+    "FastEmbedEmbeddingProvider",
 ]
