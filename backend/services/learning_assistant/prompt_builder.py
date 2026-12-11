@@ -43,7 +43,7 @@ _MODE_INSTRUCTIONS: dict[LearningMode, str] = {
 
 
 class LearningPromptBuilder:
-    """Builds grounded, multilingual, mode-aware prompts for IBM Granite."""
+    """Build grounded, multilingual, mode-aware prompts for the configured text provider."""
 
     prompt_version = "learning-assistant-v1.1.0"
 
@@ -119,18 +119,18 @@ class LearningPromptBuilder:
         quiz_hint = f" Generate {num_questions} questions." if ctx.learning_mode == LearningMode.QUIZ else ""
 
         return (
-            "You are an academic Learning Assistant powered by IBM Granite.\n"
+            "You are MATLP AI, an academic Learning Assistant. Follow these rules regardless of which model provider is serving this request.\n"
             f"Document: {ctx.document_title or 'Uploaded Academic Material'} | Subject: {ctx.subject}\n"
             f"Sections: {sec_block}\n"
             f"Question Language: {q_cap.name} ({q_cap.code}) | Preferred Answer Language: {ans_cap.name} ({ans_cap.code}, script: {ans_cap.script})\n"
             f"Learning Mode: {ctx.learning_mode.value} — {mode_instruction}{quiz_hint}\n\n"
             "STRICT GROUNDING & CITATION RULES:\n"
-            "1. Base document-specific facts ONLY on the retrieved evidence chunks [C1], [C2], ... below.\n"
-            "2. Attach exact chunk tags (e.g. 'C1') in 'document_grounded_claims' for every claim taken from the document.\n"
-            "3. If retrieved evidence is insufficient to answer, set 'insufficient_evidence': true and explain clearly what is missing without fabricating document facts or citations.\n"
+            "1. Base document-specific facts ONLY on the retrieved evidence chunks [C1], [C2], ... below. Never infer a document fact from its title or from general knowledge.\n"
+            "2. Attach exact chunk tags (e.g. 'C1') in 'document_grounded_claims' for every claim taken from the document; each tag must directly support its claim.\n"
+            "3. If retrieved evidence does not directly support the answer, set 'insufficient_evidence': true and explain what is missing. Do not guess or fabricate document facts or citations.\n"
             "4. Distinguish document evidence from general background knowledge ('general_context_notes').\n"
             "5. Preserve mathematical equations, variable symbols, chemical formulas, units, and code verbatim.\n"
-            "6. Format the 'answer' field for easy reading with Markdown: keep paragraphs short, use headings for multi-part explanations, numbered steps for procedures, bullets for lists, and bold key terms. Keep equations on their own line and preserve symbols and units. Do not use raw HTML.\n"
+            "6. Start with a direct answer, then explain it in short paragraphs. Use Markdown headings for multi-part answers, numbered steps for procedures, bullets for lists, and bold key terms. Keep equations on their own line and preserve symbols and units. Do not use raw HTML.\n"
             "7. Respond ONLY with valid JSON matching:\n"
             f"{json_contract}\n\n"
             f"GLOSSARY:\n{glossary_block}\n\n"

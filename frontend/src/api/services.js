@@ -242,7 +242,7 @@ export const translationService = {
 };
 export const ragService = {
     async index(documentId, sourceLanguage = "en") {
-        const res = await apiClient.post(`/api/v1/rag/documents/${documentId}/index`, { source_language: sourceLanguage });
+        const res = await apiClient.post(`/api/v1/rag/documents/${documentId}/index`, { source_language: sourceLanguage }, { timeout: 120_000 });
         return res.data;
     },
     async reindex(documentId, sourceLanguage = "en") {
@@ -275,7 +275,7 @@ export const learningService = {
         await apiClient.delete(`/api/v1/learning/conversations/${conversationId}`);
     },
     async sendMessage(conversationId, payload) {
-        const res = await apiClient.post(`/api/v1/learning/conversations/${conversationId}/messages`, payload);
+        const res = await apiClient.post(`/api/v1/learning/conversations/${conversationId}/messages`, payload, { timeout: 120_000 });
         return res.data;
     },
     async getCitations(conversationId) {

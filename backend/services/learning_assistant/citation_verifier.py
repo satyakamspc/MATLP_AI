@@ -38,13 +38,15 @@ class CitationVerifier:
         limitations: list[str] = []
 
         if parsed is None:
-            text = (raw_output or "").strip()
             limitations.append("non_structured_model_response")
             if not chunk_tag_map:
                 limitations.append("no_source_citations_available")
             return VerifiedAssistantPayload(
-                answer=text,
-                insufficient_evidence=not bool(chunk_tag_map),
+                answer=(
+                    "I couldn't verify this response against the document. Please rephrase the question "
+                    "or ask about a specific section."
+                ),
+                insufficient_evidence=True,
                 citations=[],
                 limitations=limitations,
             )
@@ -105,6 +107,11 @@ class CitationVerifier:
                 f"discarded_unverifiable_chunk_refs:{','.join(sorted(set(dropped_invalid_refs)))}"
             )
         if not citations:
+            insufficient = True
+            answer = (
+                "I found document text, but couldn't verify a source passage for this answer. "
+                "Please rephrase the question or ask about a specific section."
+            )
             if not chunk_tag_map:
                 limitations.append("no_matching_document_passages_retrieved")
             else:

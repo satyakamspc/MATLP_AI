@@ -348,7 +348,10 @@ def get_embedding_provider(
     settings: Settings = Depends(get_app_settings),
 ) -> EmbeddingProviderProtocol:
     """Provide cached SentenceTransformer multilingual embedding provider."""
-    return SentenceTransformerEmbeddingProvider(model_name=settings.embedding_model_name)
+    return SentenceTransformerEmbeddingProvider(
+        model_name=settings.embedding_model_name,
+        local_files_only=settings.app_env.strip().lower() == "production",
+    )
 
 
 def get_vector_store(

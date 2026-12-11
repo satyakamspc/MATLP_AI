@@ -14,7 +14,9 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     APP_PORT=8080 \
     PORT=8080 \
     STORAGE_ROOT=/app/data \
-    CHROMA_PERSIST_DIR=/app/data/chroma
+    CHROMA_PERSIST_DIR=/app/data/chroma \
+    HF_HOME=/opt/huggingface \
+    TOKENIZERS_PARALLELISM=false
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     libgl1 libglib2.0-0 libgomp1 tesseract-ocr \
@@ -24,7 +26,8 @@ WORKDIR /app
 COPY pyproject.toml README.md ./
 COPY backend/ ./backend/
 RUN pip install --no-cache-dir . \
-    && python -m spacy download en_core_web_sm
+    && python -m spacy download en_core_web_sm \
+    && python -c "from huggingface_hub import snapshot_download; snapshot_download(repo_id='sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2')"
 COPY --from=frontend-build /build/frontend/dist ./frontend/dist
 
 EXPOSE 8080

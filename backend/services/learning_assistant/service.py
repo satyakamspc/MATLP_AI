@@ -208,9 +208,12 @@ class LearningAssistantService:
         q_lang = LanguageCapabilityRegistry.resolve_source_language(request.question, request.question_language)
 
         docs = [self._load_authorized_document(did, current_user_id=current_user_id) for did in conv.document_ids]
+        t_index = time.perf_counter()
         for did in conv.document_ids:
             self._ensure_indexed(did, current_user_id=current_user_id)
+        index_ms = round((time.perf_counter() - t_index) * 1000, 1)
 
+        t_retrieval = time.perf_counter()
         search_resp = self.rag_service.search(
             RagSearchRequest(
                 query=request.question,
@@ -223,6 +226,18 @@ class LearningAssistantService:
                 min_score=0.05,
             ),
             current_user_id=current_user_id,
+        )
+        retrieval_ms = round((time.perf_counter() - t_retrieval) * 1000, 1)
+        logger.info(
+            "Learning assistant retrieval completed",
+            extra={
+                "extra_fields": {
+                    "document_count": len(conv.document_ids),
+                    "retrieved_chunk_count": len(search_resp.results),
+                    "index_ms": index_ms,
+                    "retrieval_ms": retrieval_ms,
+                }
+            },
         )
 
         ext_snippets = self._fetch_external(request.question) if request.include_external_resources else []
@@ -250,6 +265,30 @@ class LearningAssistantService:
             question_language=q_lang,
             answer_language=ans_lang,
         )
+
+        if not ctx.retrieved_chunks and not ext_snippets:
+            assistant_msg = ChatMessage(
+                message_id=f"msg_{uuid4().hex[:12]}",
+                conversation_id=conv.conversation_id,
+                role="assistant",
+                content=(
+                    "I couldn't find a relevant passage in this document, so I can't give a reliable "
+                    "document-based answer yet. Check that the document is indexed, then try a question "
+                    "using its wording or section title."
+                ),
+                learning_mode=mode,
+                question_language=q_lang,
+                answer_language=ans_lang,
+                insufficient_evidence=True,
+                limitations=["no_matching_document_passages_retrieved"],
+            )
+            conv.messages.extend([user_msg, assistant_msg])
+            conv.learning_mode = mode
+            conv.preferred_answer_language = ans_lang
+            conv.updated_at = utc_now()
+            self.memory.refresh_summary_if_needed(conv)
+            self._save_conversation(conv)
+            return assistant_msg
 
         feature_key = "document_summarization" if mode == LearningMode.CHAPTER_SUMMARY else "rag_answer_generation"
         verified, model_id, token_usage, provider, fallback_triggered, fallback_reason = self._invoke_and_verify(
@@ -781,7 +820,7 @@ class LearningAssistantService:
             feature_key=feature_key,
             prompt=prompt,
             max_tokens=1400,
-            temperature=0.1,
+            temperature=0.0,
             json_mode=True,
             requested_provider=requested_provider,
             allow_rate_limit_fallback=True,
@@ -868,12 +907,17 @@ class LearningAssistantService:
 
     def _ensure_indexed(self, document_id: str, *, current_user_id: str | None) -> None:
         status = self.rag_service.get_status(document_id, current_user_id=current_user_id)
-        if status.status in {IndexStatus.PENDING, IndexStatus.NEEDS_REINDEX, IndexStatus.FAILED}:
+        has_vectors = self.rag_service.vector_store.count_document_chunks(
+            document_id=document_id,
+            owner_id=status.owner_id,
+        ) > 0
+        missing_vector_index = status.status == IndexStatus.COMPLETED and not has_vectors
+        if status.status in {IndexStatus.PENDING, IndexStatus.NEEDS_REINDEX, IndexStatus.FAILED} or missing_vector_index:
             self.rag_service.index_document(
                 document_id,
                 RagIndexRequest(),
                 current_user_id=current_user_id,
-                force_reindex=(status.status == IndexStatus.NEEDS_REINDEX),
+                force_reindex=(status.status in {IndexStatus.NEEDS_REINDEX, IndexStatus.COMPLETED}),
             )
 
     def _fetch_external(self, query: str) -> list[ExternalResourceSnippet]:
